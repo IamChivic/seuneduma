@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4ece1">
+<title>Seun Edema</title>
+<meta name="description" content="Seun Edema — business analyst, creative, builder. A personal site in the shape of a phone. Swipe up to unlock.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+<div class="ambient" aria-hidden="true"></div>
+
+<main class="stage">
+  <div class="phone" id="phone" data-wall="paper">
+    <span class="hw hw-volume" aria-hidden="true"></span>
+    <span class="hw hw-power" aria-hidden="true"></span>
+
+    <div class="screen" id="screen">
+
+      <!-- wallpapers -->
+      <div class="walls" aria-hidden="true">
+        <div class="wall wall-paper" data-name="paper">
+          <span class="arc arc-1"></span><span class="arc arc-2"></span><span class="arc arc-3"></span>
+          <span class="monogram">se</span>
+        </div>
+        <div class="wall" data-name="portrait" style="background-image:url('images/wall-portrait.jpg')"></div>
+        <div class="wall" data-name="analyst" style="background-image:url('images/wall-analyst.jpg')"></div>
+        <div class="wall" data-name="artist" style="background-image:url('images/wall-artist.jpg')"></div>
+      </div>
+      <div class="scrim" aria-hidden="true"></div>
+      <div class="screen-veil" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+
+      <!-- status bar -->
+      <div class="statusbar" id="statusbar">
+        <span class="sb-time" id="sbTime">9:41</span>
+        <span class="sb-right">
+          <svg viewBox="0 0 18 12" width="18" height="12" aria-hidden="true"><path d="M1 9.5h2.2V11H1zM5 7.2h2.2V11H5zM9 4.6h2.2V11H9zM13 1.4h2.2V11H13z" fill="currentColor"/></svg>
+          <svg viewBox="0 0 16 12" width="16" height="12" aria-hidden="true"><path d="M8 9.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4zM4.9 8.1l1.2 1.2a2.7 2.7 0 0 1 3.8 0l1.2-1.2a4.4 4.4 0 0 0-6.2 0zM2.6 5.8 3.8 7a6.2 6.2 0 0 1 8.4 0l1.2-1.2a7.9 7.9 0 0 0-10.8 0z" fill="currentColor"/></svg>
+          <span class="battery"><i></i></span>
+        </span>
+      </div>
+
+      <div class="island" aria-hidden="true"></div>
+
+      <!-- lock screen -->
+      <section class="lock" id="lock" aria-label="Lock screen">
+        <div class="lock-top">
+          <p class="eyebrow light" id="dateLine">Wednesday, 9 December</p>
+          <div class="clock" id="clock">9:41</div>
+        </div>
+
+        <div class="lock-mid">
+          <div class="notif">
+            <span class="notif-ico">se</span>
+            <div>
+              <p class="notif-title">SEUN OS <span>now</span></p>
+              <p class="notif-body">A little corner of the internet, in the shape of a phone. Swipe up and open an app.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lock-bottom">
+          <h1 class="lock-name">Seun<br><em>Edema</em></h1>
+          <p class="roles">
+            <span>Business Analyst</span><span>Glow-up fairy godsister</span><span>Concerned Party</span><span>Upcoming rich person</span><span>Part-time hot babe</span><span>Retired troublemaker</span><span>Social Prefect</span>
+          </p>
+          <div class="lock-actions">
+            <a class="pill" href="https://www.instagram.com/seun_edema" target="_blank" rel="noopener">
+              Follow on Instagram
+              <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+            <button class="unlock" id="unlockBtn" aria-label="Unlock the phone">
+              <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 14 6-6 6 6"/></svg></span>
+              Swipe up to unlock
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- home screen -->
+      <section class="home" id="home" aria-label="Home screen" aria-hidden="true">
+        <header class="greet">
+          <div>
+            <p class="eyebrow" id="greeting">Good evening</p>
+            <p class="greet-name">Seun’s <em>phone</em></p>
+          </div>
+          <p class="greet-date" id="homeDate">Wed 9 Dec</p>
+        </header>
+
+        <figure class="widget">
+          <blockquote>“I have multiple interests, and I’m learning to see that as an advantage.”</blockquote>
+          <figcaption>From the notes</figcaption>
+        </figure>
+
+        <nav class="grid" id="homeGrid" aria-label="Apps"></nav>
+        <nav class="dock" id="dock" aria-label="Social links"></nav>
+      </section>
+
+      <!-- folder -->
+      <section class="folder" id="folder" aria-label="Folder" aria-hidden="true">
+        <div class="folder-bg" id="folderBg" aria-hidden="true"></div>
+        <div class="folder-panel">
+          <header class="folder-head">
+            <div class="folder-avatar" id="folderAvatar" aria-hidden="true"></div>
+            <div>
+              <h2 id="folderTitle">Analyst</h2>
+              <p id="folderSub">Think. Analyse. Build.</p>
+            </div>
+          </header>
+          <nav class="grid folder-grid" id="folderGrid" aria-label="Folder apps"></nav>
+          <button class="folder-close" id="folderClose">Close folder</button>
+        </div>
+      </section>
+
+      <!-- app page -->
+      <article class="app" id="page" aria-label="App" aria-hidden="true">
+        <header class="appbar">
+          <button class="back" id="back" aria-label="Go back">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg>
+            <span>Back</span>
+          </button>
+          <span class="appbar-title" id="appTitle"></span>
+          <span class="appbar-mark" aria-hidden="true">se</span>
+        </header>
+        <div class="scroll" id="pageBody" tabindex="-1"></div>
+      </article>
+
+      <!-- lightbox -->
+      <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
+        <div class="lb-top">
+          <span class="lb-count" id="lbCount">1 / 18</span>
+          <button class="lb-close" id="lbClose" aria-label="Close photos">Done</button>
+        </div>
+        <img id="lbImg" alt="">
+        <div class="lb-controls">
+          <button id="lbPrev" aria-label="Previous photo">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg>
+          </button>
+          <button id="lbNext" aria-label="Next photo">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <button class="homebar" id="homebar" aria-label="Go to home screen"></button>
+    </div>
+  </div>
+
+  <p class="caption">SEUN OS <span>·</span> VOL. 2 <span>·</span> 2026</p>
+</main>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
